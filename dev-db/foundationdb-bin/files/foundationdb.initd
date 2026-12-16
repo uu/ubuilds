@@ -1,0 +1,15 @@
+#!/sbin/openrc-run
+# Copyright 2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+description="FoundationDB process monitor"
+pidfile="/run/fdbmonitor.pid"
+command="/usr/sbin/fdbmonitor"
+command_args="--conffile ${FDB_CONF:-/etc/foundationdb/foundationdb.conf} --lockfile ${pidfile} --daemonize"
+retry="SIGTERM/30/SIGKILL/5"
+
+depend() {
+	need localmount net
+	use logger
+	after bootmisc
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="project">
+		<email>maintainer-needed@gentoo.org</email>
+		<name>Maintainer Needed</name>
+	</maintainer>
+	<longdescription lang="en">
+		FoundationDB is a distributed, ordered key-value store with ACID
+		transactions. This package installs the official 8.0.1 client and
+		server binaries published by the FoundationDB project.
+	</longdescription>
+	<use>
+		<flag name="server">Install fdbserver, fdbmonitor, and the default single-process configuration</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">apple/foundationdb</remote-id>
+		<bugs-to>https://github.com/apple/foundationdb/issues</bugs-to>
+	</upstream>
+</pkgmetadata>

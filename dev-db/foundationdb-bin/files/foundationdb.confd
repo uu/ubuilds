@@ -1,0 +1,3 @@
+# Configuration file passed to fdbmonitor.
+# Edit the file itself to add or remove fdbserver processes.
+FDB_CONF="/etc/foundationdb/foundationdb.conf"
