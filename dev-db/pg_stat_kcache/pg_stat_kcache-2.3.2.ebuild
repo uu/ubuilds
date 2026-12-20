@@ -1,13 +1,13 @@
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=7
+EAPI=8
 
-POSTGRES_COMPAT=( 12 13 )
+POSTGRES_COMPAT=( 14 15 16 17 18 19 )
 POSTGRES_USEDEP="server"
 
 PSRC="REL${PV//./_}"
 S="${WORKDIR}/${PN}-${PSRC}"
-inherit eutils postgres-multi
+inherit postgres-multi
 
 SLOT="0"
 
@@ -27,7 +27,6 @@ DEPEND="
 RDEPEND="${DEPEND}"
 
 src_prepare() {
-	eapply_user
 	postgres-multi_src_prepare
 }
 
