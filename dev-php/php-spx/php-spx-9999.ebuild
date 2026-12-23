@@ -7,7 +7,7 @@ PHP_EXT_INI="yes"
 PHP_EXT_ZENDEXT="no"
 DOCS=( README.md )
 
-USE_PHP="php8-1 php8-2 php8-3"
+USE_PHP="php8-1 php8-2 php8-3 php8-4 php8-5 php8-6"
 
 inherit php-ext-source-r3 git-r3
 
